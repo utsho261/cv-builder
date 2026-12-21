@@ -4595,7 +4595,7 @@ function FormPanel({
                     </div>
                   </div>
 
-                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: 8 }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
                     <div>
                       <label style={labelStyle}>Field of Study</label>
                       <input
@@ -4610,6 +4610,22 @@ function FormPanel({
                         }
                         style={inputStyle}
                         placeholder="Computer Science & Engineering"
+                      />
+                    </div>
+                    <div>
+                      <label style={labelStyle}>Starting Year</label>
+                      <input
+                        value={edu.startDate}
+                        onChange={e =>
+                          onChange({
+                            ...data,
+                            education: data.education.map(x =>
+                              x.id === edu.id ? { ...x, startDate: e.target.value } : x
+                            ),
+                          })
+                        }
+                        style={inputStyle}
+                        placeholder="2021"
                       />
                     </div>
                     <div>

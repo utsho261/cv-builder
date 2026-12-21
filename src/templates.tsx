@@ -1070,7 +1070,7 @@ function EditorialCV({ data, theme }: { data: CVData; theme: any }) {
                 <div key={edu.id} style={{ marginBottom: 10 }}>
                   <div style={theme.jobTitle}>{edu.degree}</div>
                   <div style={theme.company}>{edu.field}</div>
-                  <div style={theme.meta}>{edu.institution} · {edu.endDate}</div>
+                  <div style={theme.meta}>{edu.institution} · {edu.startDate ? `${edu.startDate} – ${edu.endDate}` : edu.endDate}</div>
                   {edu.honors && <div style={theme.meta}>{edu.honors}</div>}
                 </div>
               ))}
@@ -1146,7 +1146,7 @@ function BoldHeaderCV({ data, theme }: { data: CVData; theme: any }) {
               <div key={edu.id} style={{ marginBottom: i < education.length - 1 ? 10 : 0 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline' }}>
                   <span style={theme.jobTitle}>{edu.degree}, {edu.field}</span>
-                  <span style={theme.meta}>{edu.endDate}</span>
+                  <span style={theme.meta}>{edu.startDate ? `${edu.startDate} – ${edu.endDate}` : edu.endDate}</span>
                 </div>
                 <div style={theme.company}>{edu.institution}</div>
               </div>
