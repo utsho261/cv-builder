@@ -303,3 +303,10 @@ export const emptyData: CVData = {
   certifications: [],
   languages: [],
 };
+
+// Preset corrections: graduate status (2023-2026) and placeholder contact details.
+utshoBackendCV.personal.title = 'Junior Backend Developer';
+utshoBackendCV.personal.email = 'your.email@example.com';
+utshoBackendCV.personal.phone = '+880 1XXX-XXXXXX';
+utshoBackendCV.personal.summary = 'B.Sc. in CSE graduate, BUBT 2023-2026, CGPA 3.75/4.00. Junior Backend Developer: Python, Django, DRF, PostgreSQL. Codeforces 154+ solved.';
+if (utshoBackendCV.education[0]) { utshoBackendCV.education[0].startDate = '2023'; utshoBackendCV.education[0].endDate = '2026'; utshoBackendCV.education[0].gpa = '3.75/4.00'; }
