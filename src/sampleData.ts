@@ -310,3 +310,7 @@ utshoBackendCV.personal.email = 'your.email@example.com';
 utshoBackendCV.personal.phone = '+880 1XXX-XXXXXX';
 utshoBackendCV.personal.summary = 'B.Sc. in CSE graduate, BUBT 2023-2026, CGPA 3.75/4.00. Junior Backend Developer: Python, Django, DRF, PostgreSQL. Codeforces 154+ solved.';
 if (utshoBackendCV.education[0]) { utshoBackendCV.education[0].startDate = '2023'; utshoBackendCV.education[0].endDate = '2026'; utshoBackendCV.education[0].gpa = '3.75/4.00'; }
+
+utshoAndroidCV.personal.email = 'your.email@example.com';
+utshoAndroidCV.personal.phone = '+880 1XXX-XXXXXX';
+if (utshoAndroidCV.education[0]) { utshoAndroidCV.education[0].startDate = '2023'; utshoAndroidCV.education[0].endDate = '2026'; utshoAndroidCV.education[0].gpa = '3.75/4.00'; }
